@@ -322,7 +322,7 @@ java -cp .:mysql-connector-j-8.x.xx.jar Main
 
 # 
 
-# BCA (Cyber Security Specialization)  
+# BCA (Cyber Security )  
 
 # SGT University
 
